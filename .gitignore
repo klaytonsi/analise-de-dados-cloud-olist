@@ -1,0 +1,25 @@
+# Python / Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados locais / Local data
+*.csv
+*.parquet
+*.xlsx
+*.zip
+
+# Credenciais / Credentials
+.env
+*.key
+*.pem
+secrets/
+credentials/
+
+# Sistema / System
+.DS_Store
+Thumbs.db
